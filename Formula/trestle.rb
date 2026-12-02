@@ -19,23 +19,23 @@ class Trestle < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/open-lakehouse/trestle/releases/download/olai-trestle-v0.0.43/trestle-aarch64-apple-darwin.tar.gz"
-      sha256 "c7501b71611bc3138d40ea8f61e93184f889d4421028d437071c3076b9d6064b"
+      url "https://github.com/open-lakehouse/trestle/releases/download/olai-trestle-v0.0.44/trestle-aarch64-apple-darwin.tar.gz"
+      sha256 "dde54cba9255849acb32b0b54f25aa56bc4a50ca0d8cb8ac1ec74791b9226134"
     end
     on_intel do
-      url "https://github.com/open-lakehouse/trestle/releases/download/olai-trestle-v0.0.43/trestle-x86_64-apple-darwin.tar.gz"
-      sha256 "9af58774a8b54016ddc1247125812270b2efc7c5b76d50b51af40816eb25b9fe"
+      url "https://github.com/open-lakehouse/trestle/releases/download/olai-trestle-v0.0.44/trestle-x86_64-apple-darwin.tar.gz"
+      sha256 "fe6ad5bb795e8c81020c4979c39a53258ffb23a3d3521fdedca08f6b5d4795ed"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/open-lakehouse/trestle/releases/download/olai-trestle-v0.0.43/trestle-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5ac5d08988ceac869dad2c842dd40a94af4614b71ea7716aaae19ba897229e09"
+      url "https://github.com/open-lakehouse/trestle/releases/download/olai-trestle-v0.0.44/trestle-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "f9f0a464bdb5f5d4f5bcdb8bdf9ce13548ef041d18cd36cd93e37e0c7967f861"
     end
     on_intel do
-      url "https://github.com/open-lakehouse/trestle/releases/download/olai-trestle-v0.0.43/trestle-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "fe4830fbb8e086f29cb325c639ff263066ad3962be6af47b41a933b255177725"
+      url "https://github.com/open-lakehouse/trestle/releases/download/olai-trestle-v0.0.44/trestle-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9d8967ee86fc1f33cda057bc15fc30dc86620d13de9de0d1319ecee8077e5984"
     end
   end
 
